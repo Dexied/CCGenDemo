@@ -1,0 +1,9 @@
+Binaries/
+Builds/
+Intermediate/
+Saved/
+DerivedDataCache/
+Plugins/
+FAB/
+.vs/
+*.sln
